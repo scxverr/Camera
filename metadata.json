@@ -1,0 +1,6 @@
+{
+  "name": "Camera Recorder",
+  "description": "A high-performance video recording camera app with real-time controls, pause/resume, zoom, audio toggle, front/back camera flip, and recorded video playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
